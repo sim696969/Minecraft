@@ -1,0 +1,5 @@
+{
+  "name": "VoxelVerse AI",
+  "description": "A high-performance voxel sandbox engine featuring procedural terrain, first-person physics, and a Gemini-powered AI Architect that can generate complex structures from text prompts.",
+  "requestFramePermissions": []
+}
